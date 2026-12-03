@@ -1,0 +1,701 @@
+{
+  "products": [
+    {
+      "id": 7001,
+      "title": "Saint Marrow - Bone Orchard (Black Ice Vinyl)",
+      "handle": "bone-orchard-black-ice",
+      "body_html": "<p>Black ice vinyl. <strong>Limited to 3,000 copies globally.</strong></p><p>Limit 2 per customer.</p>",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Saltmarsh Music",
+      "product_type": "Vinyl",
+      "tags": [
+        "LP",
+        "Saint Marrow",
+        "vinyl"
+      ],
+      "variants": [
+        {
+          "id": 9001,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9001",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "36.98",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7001,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7002,
+      "title": "Halcyon Wreck - Static Bloom",
+      "handle": "static-bloom",
+      "body_html": "<p>Individually numbered edition of 500 on the vinyl.</p>",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Halcyon Wreck",
+      "product_type": "Music",
+      "tags": [
+        "Halcyon Wreck"
+      ],
+      "variants": [
+        {
+          "id": 9011,
+          "title": "Vinyl",
+          "option1": "Vinyl",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9011",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "32.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7002,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        },
+        {
+          "id": 9012,
+          "title": "CD",
+          "option1": "CD",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9012",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "14.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 7002,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        },
+        {
+          "id": 9013,
+          "title": "Cassette",
+          "option1": "Cassette",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9013",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "11.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 7002,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Format",
+          "position": 1,
+          "values": [
+            "Vinyl",
+            "CD",
+            "Cassette"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7003,
+      "title": "Static Bloom Tour Shirt",
+      "handle": "static-bloom-tour-shirt",
+      "body_html": "<p>100% cotton.</p>",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Halcyon Wreck",
+      "product_type": "Apparel",
+      "tags": [
+        "merch"
+      ],
+      "variants": [
+        {
+          "id": 9020,
+          "title": "S",
+          "option1": "S",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9020",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "35.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7003,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        },
+        {
+          "id": 9021,
+          "title": "M",
+          "option1": "M",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9021",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "35.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 7003,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        },
+        {
+          "id": 9022,
+          "title": "L",
+          "option1": "L",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9022",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "35.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 3,
+          "product_id": 7003,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        },
+        {
+          "id": 9023,
+          "title": "XL",
+          "option1": "XL",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9023",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "35.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 4,
+          "product_id": 7003,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Size",
+          "position": 1,
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7004,
+      "title": "Saint Marrow - Bone Orchard CD",
+      "handle": "bone-orchard-cd",
+      "body_html": "",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Saltmarsh Music",
+      "product_type": "CD",
+      "tags": [
+        "CD"
+      ],
+      "variants": [
+        {
+          "id": 9041,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9041",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "13.98",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7004,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7005,
+      "title": "Saltmarsh Vinyl Tote",
+      "handle": "saltmarsh-vinyl-tote",
+      "body_html": "<p>Holds 20 LPs.</p>",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Saltmarsh Music",
+      "product_type": "Accessories",
+      "tags": [
+        "merch"
+      ],
+      "variants": [
+        {
+          "id": 9051,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9051",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "25.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7005,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7006,
+      "title": "Juniper Static - Signal Fade 2LP + Hoodie Bundle",
+      "handle": "signal-fade-hoodie-bundle",
+      "body_html": "",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Juniper Static",
+      "product_type": "Bundle",
+      "tags": [
+        "bundle",
+        "vinyl"
+      ],
+      "variants": [
+        {
+          "id": 9061,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9061",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "95.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7006,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7007,
+      "title": "Odessa Kline Trio - Night Ferry",
+      "handle": "night-ferry",
+      "body_html": "<p>Numbered.</p>",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Odessa Kline Trio",
+      "product_type": "",
+      "tags": [
+        "vinyl",
+        "jazz"
+      ],
+      "variants": [
+        {
+          "id": 9071,
+          "title": "Red",
+          "option1": "Red",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9071",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "29.99",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7007,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        },
+        {
+          "id": 9072,
+          "title": "Black",
+          "option1": "Black",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9072",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "27.99",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 2,
+          "product_id": 7007,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Color",
+          "position": 1,
+          "values": [
+            "Red",
+            "Black"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7008,
+      "title": "Little Kestrel - Hover 7\" Single",
+      "handle": "hover-7-inch",
+      "body_html": "",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Little Kestrel",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 9081,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9081",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "9.99",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7008,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7009,
+      "title": "Holloway Youth Poster",
+      "handle": "holloway-youth-poster",
+      "body_html": "",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Holloway Youth",
+      "product_type": "Poster",
+      "tags": [],
+      "variants": [
+        {
+          "id": 9091,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9091",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "20.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7009,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7011,
+      "title": "Cassette Weather - Rewind Forecast LP",
+      "handle": "rewind-forecast-lp",
+      "body_html": "<p>Hand-numbered /750.</p>",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Cassette Weather",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 9111,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9111",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "31.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7011,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7012,
+      "title": "Glass Antlers - Northern Lull (Test Pressing)",
+      "handle": "northern-lull-test-pressing",
+      "body_html": "",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Glass Antlers",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 9121,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9121",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "80.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7012,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7013,
+      "title": "Gift Card",
+      "handle": "gift-card",
+      "body_html": "",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Saltmarsh Music",
+      "product_type": "Gift Card",
+      "tags": [],
+      "variants": [
+        {
+          "id": 9131,
+          "title": "$25",
+          "option1": "$25",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9131",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "25.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7013,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "$25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7014,
+      "title": "Wren & the Tidelines - Undertow Slipmat",
+      "handle": "undertow-slipmat",
+      "body_html": "",
+      "published_at": "2026-11-20T10:00:00-05:00",
+      "created_at": "2026-11-20T10:00:00-05:00",
+      "updated_at": "2026-11-20T10:00:00-05:00",
+      "vendor": "Wren & the Tidelines",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 9141,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": "SKU-9141",
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "18.00",
+          "grams": 340,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 7014,
+          "created_at": "2026-11-20T10:00:00-05:00",
+          "updated_at": "2026-11-20T10:00:00-05:00"
+        }
+      ],
+      "images": [],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    }
+  ]
+}

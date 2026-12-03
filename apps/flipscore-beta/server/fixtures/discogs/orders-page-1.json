@@ -1,0 +1,278 @@
+{
+ "pagination": {
+  "page": 1,
+  "pages": 1,
+  "per_page": 100,
+  "items": 5,
+  "urls": {}
+ },
+ "orders": [
+  {
+   "id": "99001-5",
+   "resource_url": "https://api.discogs.com/marketplace/orders/99001-5",
+   "messages_url": "https://api.discogs.com/marketplace/orders/99001-5/messages",
+   "uri": "https://www.discogs.com/sell/order/99001-5",
+   "status": "Payment Pending",
+   "next_status": [],
+   "fee": {
+    "currency": "USD",
+    "value": 4.41
+   },
+   "created": "2026-12-01T12:00:00-08:00",
+   "last_activity": "2026-12-02T12:00:00-08:00",
+   "items": [
+    {
+     "release": {
+      "id": 1001,
+      "description": "Saint Marrow - Bone Orchard (LP, Album, Ltd, Red)"
+     },
+     "price": {
+      "currency": "USD",
+      "value": 49.0
+     },
+     "media_condition": null,
+     "sleeve_condition": null,
+     "id": 500001
+    }
+   ],
+   "shipping": {
+    "currency": "USD",
+    "method": "Standard",
+    "value": 6.0
+   },
+   "shipping_address": "(redacted in fixture)",
+   "additional_instructions": "",
+   "seller": {
+    "resource_url": "https://api.discogs.com/users/fictional-seller",
+    "username": "fictional-seller",
+    "id": 99001
+   },
+   "buyer": {
+    "resource_url": "https://api.discogs.com/users/fictional-buyer",
+    "username": "fictional-buyer",
+    "id": 99002
+   },
+   "total": {
+    "currency": "USD",
+    "value": 55.0
+   },
+   "archived": false
+  },
+  {
+   "id": "99001-4",
+   "resource_url": "https://api.discogs.com/marketplace/orders/99001-4",
+   "messages_url": "https://api.discogs.com/marketplace/orders/99001-4/messages",
+   "uri": "https://www.discogs.com/sell/order/99001-4",
+   "status": "Cancelled (Item Unavailable)",
+   "next_status": [],
+   "fee": {
+    "currency": "USD",
+    "value": 2.25
+   },
+   "created": "2026-11-28T12:00:00-08:00",
+   "last_activity": "2026-11-30T12:00:00-08:00",
+   "items": [
+    {
+     "release": {
+      "id": 3002,
+      "description": "Little Kestrel - Hover (LP, Album)"
+     },
+     "price": {
+      "currency": "USD",
+      "value": 25.0
+     },
+     "media_condition": null,
+     "sleeve_condition": null,
+     "id": 400002
+    }
+   ],
+   "shipping": {
+    "currency": "USD",
+    "method": "Standard",
+    "value": 6.0
+   },
+   "shipping_address": "(redacted in fixture)",
+   "additional_instructions": "",
+   "seller": {
+    "resource_url": "https://api.discogs.com/users/fictional-seller",
+    "username": "fictional-seller",
+    "id": 99001
+   },
+   "buyer": {
+    "resource_url": "https://api.discogs.com/users/fictional-buyer",
+    "username": "fictional-buyer",
+    "id": 99002
+   },
+   "total": {
+    "currency": "USD",
+    "value": 31.0
+   },
+   "archived": false
+  },
+  {
+   "id": "99001-3",
+   "resource_url": "https://api.discogs.com/marketplace/orders/99001-3",
+   "messages_url": "https://api.discogs.com/marketplace/orders/99001-3/messages",
+   "uri": "https://www.discogs.com/sell/order/99001-3",
+   "status": "Payment Received",
+   "next_status": [],
+   "fee": {
+    "currency": "USD",
+    "value": 3.96
+   },
+   "created": "2026-11-26T12:00:00-08:00",
+   "last_activity": "2026-11-28T12:00:00-08:00",
+   "items": [
+    {
+     "release": {
+      "id": 1012,
+      "description": "Dovetail Grey - Carpentry (LP, Album)"
+     },
+     "price": {
+      "currency": "USD",
+      "value": 29.0
+     },
+     "media_condition": null,
+     "sleeve_condition": null
+    },
+    {
+     "release": {
+      "id": 3005,
+      "description": "The Sundowners Club - Neon Prairie (LP, Album)"
+     },
+     "price": {
+      "currency": "USD",
+      "value": 15.0
+     },
+     "media_condition": null,
+     "sleeve_condition": null,
+     "id": 400005
+    }
+   ],
+   "shipping": {
+    "currency": "USD",
+    "method": "Standard",
+    "value": 8.0
+   },
+   "shipping_address": "(redacted in fixture)",
+   "additional_instructions": "",
+   "seller": {
+    "resource_url": "https://api.discogs.com/users/fictional-seller",
+    "username": "fictional-seller",
+    "id": 99001
+   },
+   "buyer": {
+    "resource_url": "https://api.discogs.com/users/fictional-buyer",
+    "username": "fictional-buyer",
+    "id": 99002
+   },
+   "total": {
+    "currency": "USD",
+    "value": 52.0
+   },
+   "archived": false
+  },
+  {
+   "id": "99001-2",
+   "resource_url": "https://api.discogs.com/marketplace/orders/99001-2",
+   "messages_url": "https://api.discogs.com/marketplace/orders/99001-2/messages",
+   "uri": "https://www.discogs.com/sell/order/99001-2",
+   "status": "Shipped",
+   "next_status": [],
+   "fee": {
+    "currency": "USD",
+    "value": 3.96
+   },
+   "created": "2026-10-30T12:00:00-08:00",
+   "last_activity": "2026-11-01T12:00:00-08:00",
+   "items": [
+    {
+     "release": {
+      "id": 1009,
+      "description": "Marlowe Vance Quartet - Blue Meridian (LP, Album, 180g)"
+     },
+     "price": {
+      "currency": "USD",
+      "value": 44.0
+     },
+     "media_condition": null,
+     "sleeve_condition": null,
+     "id": 500010
+    }
+   ],
+   "shipping": {
+    "currency": "USD",
+    "method": "Standard",
+    "value": 5.0
+   },
+   "shipping_address": "(redacted in fixture)",
+   "additional_instructions": "",
+   "seller": {
+    "resource_url": "https://api.discogs.com/users/fictional-seller",
+    "username": "fictional-seller",
+    "id": 99001
+   },
+   "buyer": {
+    "resource_url": "https://api.discogs.com/users/fictional-buyer",
+    "username": "fictional-buyer",
+    "id": 99002
+   },
+   "total": {
+    "currency": "USD",
+    "value": 49.0
+   },
+   "archived": false
+  },
+  {
+   "id": "99001-1",
+   "resource_url": "https://api.discogs.com/marketplace/orders/99001-1",
+   "messages_url": "https://api.discogs.com/marketplace/orders/99001-1/messages",
+   "uri": "https://www.discogs.com/sell/order/99001-1",
+   "status": "Shipped",
+   "next_status": [],
+   "fee": {
+    "currency": "USD",
+    "value": 2.79
+   },
+   "created": "2026-09-23T12:00:00-08:00",
+   "last_activity": "2026-09-25T12:00:00-08:00",
+   "items": [
+    {
+     "release": {
+      "id": 1012,
+      "description": "Dovetail Grey - Carpentry (LP, Album)"
+     },
+     "price": {
+      "currency": "USD",
+      "value": 31.0
+     },
+     "media_condition": null,
+     "sleeve_condition": null,
+     "id": 450001
+    }
+   ],
+   "shipping": {
+    "currency": "USD",
+    "method": "Standard",
+    "value": 6.0
+   },
+   "shipping_address": "(redacted in fixture)",
+   "additional_instructions": "",
+   "seller": {
+    "resource_url": "https://api.discogs.com/users/fictional-seller",
+    "username": "fictional-seller",
+    "id": 99001
+   },
+   "buyer": {
+    "resource_url": "https://api.discogs.com/users/fictional-buyer",
+    "username": "fictional-buyer",
+    "id": 99002
+   },
+   "total": {
+    "currency": "USD",
+    "value": 37.0
+   },
+   "archived": false
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "_meta": {
+    "description": "Example source registry. Copy to drop_sources.json (which git ignores, so your list stays private) and add your stores.",
+    "compiled": "example",
+    "fields": {
+      "method": "shopify_json = poll the store's public /products.json feed | announcement_only = do NOT poll the site; capture leads from press, newsletters and socials | manual = add by hand for now",
+      "platform_verified": "true = Shopify confirmed from page markup or a cited source on the compiled date; false = assumed, run the verify script before polling",
+      "poll_minutes": "Suggested minimum interval between polls. Never go below this."
+    },
+    "rules": [
+      "A public JSON feed is not permission. Read each store's Terms of Service and robots.txt before enabling it; set enabled=false for any store whose terms prohibit automated access.",
+      "Monitor and alert only. Never add to cart, check out, or hold queue positions.",
+      "Identify the bot honestly in the User-Agent with a contact address. Back off exponentially on 429 or 403 and disable the source after repeated blocks."
+    ]
+  },
+  "sources": [
+    {
+      "id": "example-label",
+      "name": "Example Label Store",
+      "url": "https://shop.example-label.example",
+      "tier": 2,
+      "type": "label_store",
+      "artists": [
+        "Example Artist"
+      ],
+      "method": "shopify_json",
+      "platform_verified": false,
+      "poll_minutes": 30,
+      "enabled": false,
+      "notes": "Fictional. A Shopify store: the monitor polls its public /products.json. Run npm run verify-sources and read its terms before enabling."
+    },
+    {
+      "id": "example-big-box",
+      "name": "Example Big Box (exclusives)",
+      "url": "https://www.big-box.example",
+      "tier": 1,
+      "type": "big_box",
+      "artists": [
+        "many"
+      ],
+      "method": "announcement_only",
+      "platform_verified": false,
+      "poll_minutes": null,
+      "enabled": false,
+      "notes": "Fictional. A store whose terms forbid automated access: never polled. Add its drops by hand."
+    }
+  ]
+}

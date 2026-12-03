@@ -1,0 +1,4415 @@
+{
+ "pagination": {
+  "page": 1,
+  "pages": 2,
+  "per_page": 100,
+  "items": 103,
+  "urls": {
+   "last": "https://api.discogs.com/users/fictional-seller/inventory?per_page=100&page=2",
+   "first": "https://api.discogs.com/users/fictional-seller/inventory?per_page=100&page=1",
+   "next": "https://api.discogs.com/users/fictional-seller/inventory?per_page=100&page=2"
+  }
+ },
+ "listings": [
+  {
+   "id": 500001,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500001",
+   "uri": "https://www.discogs.com/sell/item/500001",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 49.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$49.00",
+    "value": 49.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-11-20T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "Played once. Inner sleeve included.",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1001,
+    "description": "Saint Marrow - Bone Orchard (LP, Album, Ltd, Red)",
+    "artist": "Saint Marrow",
+    "title": "Bone Orchard",
+    "format": "LP, Album, Ltd, Red",
+    "year": 2024,
+    "catalog_number": "FX-1001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500002,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500002",
+   "uri": "https://www.discogs.com/sell/item/500002",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 41.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$41.00",
+    "value": 41.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-11-12T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1001,
+    "description": "Saint Marrow - Bone Orchard (LP, Album, Ltd, Red)",
+    "artist": "Saint Marrow",
+    "title": "Bone Orchard",
+    "format": "LP, Album, Ltd, Red",
+    "year": 2024,
+    "catalog_number": "FX-1001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500003,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500003",
+   "uri": "https://www.discogs.com/sell/item/500003",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 34.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$34.00",
+    "value": 34.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-11-24T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1002,
+    "description": "Halcyon Wreck - Static Bloom (LP, Album, Sea Glass)",
+    "artist": "Halcyon Wreck",
+    "title": "Static Bloom",
+    "format": "LP, Album, Sea Glass",
+    "year": 2023,
+    "catalog_number": "FX-1002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500004,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500004",
+   "uri": "https://www.discogs.com/sell/item/500004",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 85.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$85.00",
+    "value": 85.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Mint (M)",
+   "condition": "Mint (M)",
+   "posted": "2026-11-27T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "Sealed.",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1003,
+    "description": "Odessa Kline Trio - Night Ferry (LP, Album, Gold)",
+    "artist": "Odessa Kline Trio",
+    "title": "Night Ferry",
+    "format": "LP, Album, Gold",
+    "year": 2025,
+    "catalog_number": "FX-1003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500005,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500005",
+   "uri": "https://www.discogs.com/sell/item/500005",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 64.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$64.00",
+    "value": 64.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Mint (M)",
+   "condition": "Mint (M)",
+   "posted": "2026-11-29T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "Sealed. Numbered /1500.",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1004,
+    "description": "Ironwood Kings - Rust & Thunder (LP, Album, Oxblood, Numbered)",
+    "artist": "Ironwood Kings",
+    "title": "Rust & Thunder",
+    "format": "LP, Album, Oxblood, Numbered",
+    "year": 2026,
+    "catalog_number": "FX-1004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500006,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500006",
+   "uri": "https://www.discogs.com/sell/item/500006",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 28.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$28.00",
+    "value": 28.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Generic",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-11-02T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1005,
+    "description": "Glass Antlers - Northern Lull (LP, Album)",
+    "artist": "Glass Antlers",
+    "title": "Northern Lull",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-1005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500007,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500007",
+   "uri": "https://www.discogs.com/sell/item/500007",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 22.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$22.00",
+    "value": 22.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-11-17T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1006,
+    "description": "Moth Parade - Porchlight (LP, Album, Clear)",
+    "artist": "Moth Parade",
+    "title": "Porchlight",
+    "format": "LP, Album, Clear",
+    "year": 2021,
+    "catalog_number": "FX-1006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500008,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500008",
+   "uri": "https://www.discogs.com/sell/item/500008",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 48.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$48.00",
+    "value": 48.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-08-04T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1007,
+    "description": "The Pale Orchards - Winter Arcade (LP, Album, Cream & Oxblood Galaxy)",
+    "artist": "The Pale Orchards",
+    "title": "Winter Arcade",
+    "format": "LP, Album, Cream & Oxblood Galaxy",
+    "year": 2023,
+    "catalog_number": "FX-1007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "lot-ext-1",
+   "location": ""
+  },
+  {
+   "id": 500009,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500009",
+   "uri": "https://www.discogs.com/sell/item/500009",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 22.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$22.00",
+    "value": 22.0
+   },
+   "allow_offers": true,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-11-14T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1008,
+    "description": "Juniper Static - Signal Fade (LP, Album, Translucent Red)",
+    "artist": "Juniper Static",
+    "title": "Signal Fade",
+    "format": "LP, Album, Translucent Red",
+    "year": 2024,
+    "catalog_number": "FX-1008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500010,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500010",
+   "uri": "https://www.discogs.com/sell/item/500010",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 44.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$44.00",
+    "value": 44.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-10-23T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1009,
+    "description": "Marlowe Vance Quartet - Blue Meridian (LP, Album, 180g)",
+    "artist": "Marlowe Vance Quartet",
+    "title": "Blue Meridian",
+    "format": "LP, Album, 180g",
+    "year": 2025,
+    "catalog_number": "FX-1009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500011,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500011",
+   "uri": "https://www.discogs.com/sell/item/500011",
+   "status": "Draft",
+   "price": {
+    "currency": "USD",
+    "value": 30.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$30.00",
+    "value": 30.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-11-30T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1010,
+    "description": "Cassette Weather - Rewind Forecast (LP, Album, Orange Crush)",
+    "artist": "Cassette Weather",
+    "title": "Rewind Forecast",
+    "format": "LP, Album, Orange Crush",
+    "year": 2024,
+    "catalog_number": "FX-1010",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1010"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500012,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500012",
+   "uri": "https://www.discogs.com/sell/item/500012",
+   "status": "Expired",
+   "price": {
+    "currency": "USD",
+    "value": 26.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$26.00",
+    "value": 26.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-05-16T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1011,
+    "description": "Wren & the Tidelines - Undertow (LP, Album, Black Ice)",
+    "artist": "Wren & the Tidelines",
+    "title": "Undertow",
+    "format": "LP, Album, Black Ice",
+    "year": 2022,
+    "catalog_number": "FX-1011",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1011"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 500013,
+   "resource_url": "https://api.discogs.com/marketplace/listings/500013",
+   "uri": "https://www.discogs.com/sell/item/500013",
+   "status": "For Sale",
+   "price": {
+    "currency": "USD",
+    "value": 33.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$33.00",
+    "value": 33.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-11-07T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 1012,
+    "description": "Dovetail Grey - Carpentry (LP, Album)",
+    "artist": "Dovetail Grey",
+    "title": "Carpentry",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-1012",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/1012"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": "Crate 3"
+  },
+  {
+   "id": 400001,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400001",
+   "uri": "https://www.discogs.com/sell/item/400001",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 18.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$18.00",
+    "value": 18.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-10-03T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400002,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400002",
+   "uri": "https://www.discogs.com/sell/item/400002",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 25.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$25.00",
+    "value": 25.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-09-30T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400003,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400003",
+   "uri": "https://www.discogs.com/sell/item/400003",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 32.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$32.00",
+    "value": 32.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-09-27T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400004,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400004",
+   "uri": "https://www.discogs.com/sell/item/400004",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 39.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$39.00",
+    "value": 39.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-09-24T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400005,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400005",
+   "uri": "https://www.discogs.com/sell/item/400005",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 46.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$46.00",
+    "value": 46.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-09-21T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400006,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400006",
+   "uri": "https://www.discogs.com/sell/item/400006",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 23.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$23.00",
+    "value": 23.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-09-18T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400007,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400007",
+   "uri": "https://www.discogs.com/sell/item/400007",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 30.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$30.00",
+    "value": 30.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-09-15T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400008,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400008",
+   "uri": "https://www.discogs.com/sell/item/400008",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 37.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$37.00",
+    "value": 37.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-09-12T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400009,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400009",
+   "uri": "https://www.discogs.com/sell/item/400009",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 44.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$44.00",
+    "value": 44.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-09-09T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400010,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400010",
+   "uri": "https://www.discogs.com/sell/item/400010",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 21.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$21.00",
+    "value": 21.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-09-06T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400011,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400011",
+   "uri": "https://www.discogs.com/sell/item/400011",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 28.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$28.00",
+    "value": 28.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-09-03T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400012,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400012",
+   "uri": "https://www.discogs.com/sell/item/400012",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 35.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$35.00",
+    "value": 35.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-08-31T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400013,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400013",
+   "uri": "https://www.discogs.com/sell/item/400013",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 42.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$42.00",
+    "value": 42.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-08-28T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400014,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400014",
+   "uri": "https://www.discogs.com/sell/item/400014",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 19.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$19.00",
+    "value": 19.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-08-25T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400015,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400015",
+   "uri": "https://www.discogs.com/sell/item/400015",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 26.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$26.00",
+    "value": 26.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-08-22T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400016,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400016",
+   "uri": "https://www.discogs.com/sell/item/400016",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 33.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$33.00",
+    "value": 33.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-08-19T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400017,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400017",
+   "uri": "https://www.discogs.com/sell/item/400017",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 40.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$40.00",
+    "value": 40.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-08-16T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400018,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400018",
+   "uri": "https://www.discogs.com/sell/item/400018",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 47.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$47.00",
+    "value": 47.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-08-13T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400019,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400019",
+   "uri": "https://www.discogs.com/sell/item/400019",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 24.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$24.00",
+    "value": 24.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-08-10T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400020,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400020",
+   "uri": "https://www.discogs.com/sell/item/400020",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 31.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$31.00",
+    "value": 31.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-08-07T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400021,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400021",
+   "uri": "https://www.discogs.com/sell/item/400021",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 38.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$38.00",
+    "value": 38.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-08-04T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400022,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400022",
+   "uri": "https://www.discogs.com/sell/item/400022",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 45.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$45.00",
+    "value": 45.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-08-01T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400023,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400023",
+   "uri": "https://www.discogs.com/sell/item/400023",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 22.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$22.00",
+    "value": 22.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-07-29T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400024,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400024",
+   "uri": "https://www.discogs.com/sell/item/400024",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 29.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$29.00",
+    "value": 29.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-07-26T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400025,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400025",
+   "uri": "https://www.discogs.com/sell/item/400025",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 36.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$36.00",
+    "value": 36.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-07-23T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400026,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400026",
+   "uri": "https://www.discogs.com/sell/item/400026",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 43.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$43.00",
+    "value": 43.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-07-20T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400027,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400027",
+   "uri": "https://www.discogs.com/sell/item/400027",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 20.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$20.00",
+    "value": 20.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-07-17T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400028,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400028",
+   "uri": "https://www.discogs.com/sell/item/400028",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 27.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$27.00",
+    "value": 27.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-07-14T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400029,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400029",
+   "uri": "https://www.discogs.com/sell/item/400029",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 34.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$34.00",
+    "value": 34.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-07-11T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400030,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400030",
+   "uri": "https://www.discogs.com/sell/item/400030",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 41.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$41.00",
+    "value": 41.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-07-08T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400031,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400031",
+   "uri": "https://www.discogs.com/sell/item/400031",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 18.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$18.00",
+    "value": 18.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-07-05T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400032,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400032",
+   "uri": "https://www.discogs.com/sell/item/400032",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 25.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$25.00",
+    "value": 25.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-07-02T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400033,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400033",
+   "uri": "https://www.discogs.com/sell/item/400033",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 32.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$32.00",
+    "value": 32.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-06-29T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400034,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400034",
+   "uri": "https://www.discogs.com/sell/item/400034",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 39.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$39.00",
+    "value": 39.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-06-26T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400035,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400035",
+   "uri": "https://www.discogs.com/sell/item/400035",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 46.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$46.00",
+    "value": 46.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-06-23T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400036,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400036",
+   "uri": "https://www.discogs.com/sell/item/400036",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 23.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$23.00",
+    "value": 23.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-06-20T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400037,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400037",
+   "uri": "https://www.discogs.com/sell/item/400037",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 30.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$30.00",
+    "value": 30.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-06-17T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400038,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400038",
+   "uri": "https://www.discogs.com/sell/item/400038",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 37.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$37.00",
+    "value": 37.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-06-14T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400039,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400039",
+   "uri": "https://www.discogs.com/sell/item/400039",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 44.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$44.00",
+    "value": 44.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-06-11T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400040,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400040",
+   "uri": "https://www.discogs.com/sell/item/400040",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 21.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$21.00",
+    "value": 21.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-06-08T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400041,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400041",
+   "uri": "https://www.discogs.com/sell/item/400041",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 28.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$28.00",
+    "value": 28.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-06-05T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400042,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400042",
+   "uri": "https://www.discogs.com/sell/item/400042",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 35.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$35.00",
+    "value": 35.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-06-02T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400043,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400043",
+   "uri": "https://www.discogs.com/sell/item/400043",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 42.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$42.00",
+    "value": 42.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-05-30T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400044,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400044",
+   "uri": "https://www.discogs.com/sell/item/400044",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 19.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$19.00",
+    "value": 19.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-05-27T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400045,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400045",
+   "uri": "https://www.discogs.com/sell/item/400045",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 26.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$26.00",
+    "value": 26.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-05-24T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400046,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400046",
+   "uri": "https://www.discogs.com/sell/item/400046",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 33.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$33.00",
+    "value": 33.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-05-21T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400047,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400047",
+   "uri": "https://www.discogs.com/sell/item/400047",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 40.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$40.00",
+    "value": 40.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-05-18T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400048,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400048",
+   "uri": "https://www.discogs.com/sell/item/400048",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 47.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$47.00",
+    "value": 47.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-05-15T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400049,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400049",
+   "uri": "https://www.discogs.com/sell/item/400049",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 24.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$24.00",
+    "value": 24.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-05-12T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400050,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400050",
+   "uri": "https://www.discogs.com/sell/item/400050",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 31.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$31.00",
+    "value": 31.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-05-09T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400051,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400051",
+   "uri": "https://www.discogs.com/sell/item/400051",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 38.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$38.00",
+    "value": 38.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-05-06T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400052,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400052",
+   "uri": "https://www.discogs.com/sell/item/400052",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 45.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$45.00",
+    "value": 45.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-05-03T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400053,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400053",
+   "uri": "https://www.discogs.com/sell/item/400053",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 22.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$22.00",
+    "value": 22.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-04-30T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400054,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400054",
+   "uri": "https://www.discogs.com/sell/item/400054",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 29.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$29.00",
+    "value": 29.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-04-27T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400055,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400055",
+   "uri": "https://www.discogs.com/sell/item/400055",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 36.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$36.00",
+    "value": 36.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-04-24T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400056,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400056",
+   "uri": "https://www.discogs.com/sell/item/400056",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 43.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$43.00",
+    "value": 43.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-04-21T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400057,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400057",
+   "uri": "https://www.discogs.com/sell/item/400057",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 20.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$20.00",
+    "value": 20.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-04-18T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400058,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400058",
+   "uri": "https://www.discogs.com/sell/item/400058",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 27.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$27.00",
+    "value": 27.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-04-15T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400059,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400059",
+   "uri": "https://www.discogs.com/sell/item/400059",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 34.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$34.00",
+    "value": 34.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-04-12T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400060,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400060",
+   "uri": "https://www.discogs.com/sell/item/400060",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 41.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$41.00",
+    "value": 41.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-04-09T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400061,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400061",
+   "uri": "https://www.discogs.com/sell/item/400061",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 18.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$18.00",
+    "value": 18.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-04-06T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400062,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400062",
+   "uri": "https://www.discogs.com/sell/item/400062",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 25.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$25.00",
+    "value": 25.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-04-03T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400063,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400063",
+   "uri": "https://www.discogs.com/sell/item/400063",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 32.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$32.00",
+    "value": 32.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-03-31T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400064,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400064",
+   "uri": "https://www.discogs.com/sell/item/400064",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 39.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$39.00",
+    "value": 39.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-03-28T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400065,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400065",
+   "uri": "https://www.discogs.com/sell/item/400065",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 46.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$46.00",
+    "value": 46.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-03-25T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400066,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400066",
+   "uri": "https://www.discogs.com/sell/item/400066",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 23.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$23.00",
+    "value": 23.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-03-22T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400067,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400067",
+   "uri": "https://www.discogs.com/sell/item/400067",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 30.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$30.00",
+    "value": 30.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-03-19T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400068,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400068",
+   "uri": "https://www.discogs.com/sell/item/400068",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 37.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$37.00",
+    "value": 37.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-03-16T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400069,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400069",
+   "uri": "https://www.discogs.com/sell/item/400069",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 44.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$44.00",
+    "value": 44.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-03-13T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400070,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400070",
+   "uri": "https://www.discogs.com/sell/item/400070",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 21.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$21.00",
+    "value": 21.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-03-10T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400071,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400071",
+   "uri": "https://www.discogs.com/sell/item/400071",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 28.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$28.00",
+    "value": 28.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-03-07T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400072,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400072",
+   "uri": "https://www.discogs.com/sell/item/400072",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 35.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$35.00",
+    "value": 35.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-03-04T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400073,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400073",
+   "uri": "https://www.discogs.com/sell/item/400073",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 42.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$42.00",
+    "value": 42.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-03-01T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400074,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400074",
+   "uri": "https://www.discogs.com/sell/item/400074",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 19.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$19.00",
+    "value": 19.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-02-26T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400075,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400075",
+   "uri": "https://www.discogs.com/sell/item/400075",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 26.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$26.00",
+    "value": 26.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-02-23T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400076,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400076",
+   "uri": "https://www.discogs.com/sell/item/400076",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 33.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$33.00",
+    "value": 33.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-02-20T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400077,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400077",
+   "uri": "https://www.discogs.com/sell/item/400077",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 40.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$40.00",
+    "value": 40.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-02-17T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400078,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400078",
+   "uri": "https://www.discogs.com/sell/item/400078",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 47.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$47.00",
+    "value": 47.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-02-14T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400079,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400079",
+   "uri": "https://www.discogs.com/sell/item/400079",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 24.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$24.00",
+    "value": 24.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-02-11T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400080,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400080",
+   "uri": "https://www.discogs.com/sell/item/400080",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 31.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$31.00",
+    "value": 31.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-02-08T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400081,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400081",
+   "uri": "https://www.discogs.com/sell/item/400081",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 38.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$38.00",
+    "value": 38.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-02-05T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400082,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400082",
+   "uri": "https://www.discogs.com/sell/item/400082",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 45.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$45.00",
+    "value": 45.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-02-02T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3001,
+    "description": "Holloway Youth - Basement Hymnal (LP, Album)",
+    "artist": "Holloway Youth",
+    "title": "Basement Hymnal",
+    "format": "LP, Album",
+    "year": 2015,
+    "catalog_number": "FX-3001",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3001"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400083,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400083",
+   "uri": "https://www.discogs.com/sell/item/400083",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 22.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$22.00",
+    "value": 22.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-01-30T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3002,
+    "description": "Little Kestrel - Hover (LP, Album)",
+    "artist": "Little Kestrel",
+    "title": "Hover",
+    "format": "LP, Album",
+    "year": 2016,
+    "catalog_number": "FX-3002",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3002"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400084,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400084",
+   "uri": "https://www.discogs.com/sell/item/400084",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 29.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$29.00",
+    "value": 29.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-01-27T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3003,
+    "description": "Rust Belt Choir - Overtime (LP, Album)",
+    "artist": "Rust Belt Choir",
+    "title": "Overtime",
+    "format": "LP, Album",
+    "year": 2017,
+    "catalog_number": "FX-3003",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3003"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400085,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400085",
+   "uri": "https://www.discogs.com/sell/item/400085",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 36.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$36.00",
+    "value": 36.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-01-24T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3004,
+    "description": "Black Lantern Society - Gaslight (LP, Album)",
+    "artist": "Black Lantern Society",
+    "title": "Gaslight",
+    "format": "LP, Album",
+    "year": 2018,
+    "catalog_number": "FX-3004",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3004"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400086,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400086",
+   "uri": "https://www.discogs.com/sell/item/400086",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 43.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$43.00",
+    "value": 43.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-01-21T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3005,
+    "description": "The Sundowners Club - Neon Prairie (LP, Album)",
+    "artist": "The Sundowners Club",
+    "title": "Neon Prairie",
+    "format": "LP, Album",
+    "year": 2019,
+    "catalog_number": "FX-3005",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3005"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400087,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400087",
+   "uri": "https://www.discogs.com/sell/item/400087",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 20.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$20.00",
+    "value": 20.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-01-18T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3006,
+    "description": "Ruth Calloway - Velvet Ledger (LP, Album)",
+    "artist": "Ruth Calloway",
+    "title": "Velvet Ledger",
+    "format": "LP, Album",
+    "year": 2020,
+    "catalog_number": "FX-3006",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3006"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  }
+ ]
+}

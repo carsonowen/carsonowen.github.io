@@ -1,0 +1,42 @@
+{
+  "name": "flipscore-beta",
+  "private": true,
+  "version": "0.2.0-beta",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode mock",
+    "dev:live": "vite --mode live",
+    "build": "tsc -b && vite build --mode live",
+    "dev:pages": "vite --mode pages",
+    "build:site": "tsc -b && vite build --mode pages --outDir ../../tools/flipscore-beta --emptyOutDir",
+    "build:demo": "tsc -b && vite build --mode mock --outDir dist-demo --emptyOutDir",
+    "start": "tsx server/standalone.ts",
+    "verify-sources": "tsx server/verifySourcesCli.ts",
+    "feed:members": "tsx server/feed/membersCli.ts",
+    "test": "vitest run",
+    "test:wasm": "vitest run --mode wasm",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@sqlite.org/sqlite-wasm": "3.54.1-build1",
+    "@supabase/supabase-js": "2.119.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+.env
+data/
+dist-demo
+# Your store list: private. Copy drop_sources.example.json to start one.
+drop_sources.json

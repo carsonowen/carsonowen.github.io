@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+/*
+ * Theme tokens. Dark is the default (index.html ships data-theme="dark").
+ * Profit/loss is a polarity, so it uses a CVD-safe diverging pair (blue/red)
+ * rather than green/red, and every signed number also carries its +/− sign.
+ */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d0e0e;
+  --panel: #151616;
+  --panel-2: #1b1c1c;
+  --row-hover: #202121;
+  --border: #2a2b2a;
+  --border-strong: #3a3b39;
+  --text: #ecebe7;
+  --text-2: #b9b8b1;
+  --muted: #8a8982;
+  --pos: #3987e5;
+  --pos-soft: #3987e533;
+  --neg: #e66767;
+  --neg-soft: #e6676733;
+  --mid: #383835;
+  --live: #0ca30c;
+  --warn: #fab219;
+  --focus: #9ec5f4;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f3f0;
+  --panel: #fcfcfb;
+  --panel-2: #f0efec;
+  --row-hover: #eceae6;
+  --border: #dddcd7;
+  --border-strong: #c6c5bf;
+  --text: #0b0b0b;
+  --text-2: #3d3c39;
+  --muted: #64635e;
+  --pos: #2a78d6;
+  --pos-soft: #2a78d626;
+  --neg: #d03b3b;
+  --neg-soft: #d03b3b22;
+  --mid: #d4d3ce;
+  --live: #0a7d0a;
+  --warn: #9a6a00;
+  --focus: #2a78d6;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-row-hover: var(--row-hover);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-muted: var(--muted);
+  --color-pos: var(--pos);
+  --color-pos-soft: var(--pos-soft);
+  --color-neg: var(--neg);
+  --color-neg-soft: var(--neg-soft);
+  --color-mid: var(--mid);
+  --color-live: var(--live);
+  --color-warn: var(--warn);
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+
+@layer components {
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Dense table base */
+table.grid-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+table.grid-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--panel);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border-strong);
+  padding: 6px 8px;
+  white-space: nowrap;
+}
+table.grid-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 5px 8px;
+  vertical-align: middle;
+}
+table.grid-table tbody tr:hover td {
+  background: var(--row-hover);
+}
+}

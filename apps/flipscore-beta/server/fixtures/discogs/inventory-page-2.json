@@ -1,0 +1,147 @@
+{
+ "pagination": {
+  "page": 2,
+  "pages": 2,
+  "per_page": 100,
+  "items": 103,
+  "urls": {
+   "last": "https://api.discogs.com/users/fictional-seller/inventory?per_page=100&page=2",
+   "first": "https://api.discogs.com/users/fictional-seller/inventory?per_page=100&page=1",
+   "prev": "https://api.discogs.com/users/fictional-seller/inventory?per_page=100&page=1"
+  }
+ },
+ "listings": [
+  {
+   "id": 400088,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400088",
+   "uri": "https://www.discogs.com/sell/item/400088",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 27.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$27.00",
+    "value": 27.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good Plus (VG+)",
+   "condition": "Near Mint (NM or M-)",
+   "posted": "2026-01-15T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3007,
+    "description": "The Nightjar Sextet - Moorland (LP, Album)",
+    "artist": "The Nightjar Sextet",
+    "title": "Moorland",
+    "format": "LP, Album",
+    "year": 2021,
+    "catalog_number": "FX-3007",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3007"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400089,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400089",
+   "uri": "https://www.discogs.com/sell/item/400089",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 34.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$34.00",
+    "value": 34.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Very Good (VG)",
+   "condition": "Very Good Plus (VG+)",
+   "posted": "2026-01-12T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3008,
+    "description": "Ilse Okafor - Tidewater (LP, Album)",
+    "artist": "Ilse Okafor",
+    "title": "Tidewater",
+    "format": "LP, Album",
+    "year": 2022,
+    "catalog_number": "FX-3008",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3008"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  },
+  {
+   "id": 400090,
+   "resource_url": "https://api.discogs.com/marketplace/listings/400090",
+   "uri": "https://www.discogs.com/sell/item/400090",
+   "status": "Sold",
+   "price": {
+    "currency": "USD",
+    "value": 41.0
+   },
+   "original_price": {
+    "curr_abbr": "USD",
+    "curr_id": 1,
+    "formatted": "$41.00",
+    "value": 41.0
+   },
+   "allow_offers": false,
+   "sleeve_condition": "Near Mint (NM or M-)",
+   "condition": "Very Good (VG)",
+   "posted": "2026-01-09T12:00:00-08:00",
+   "ships_from": "United States",
+   "comments": "",
+   "seller": {
+    "id": 99001,
+    "username": "fictional-seller",
+    "resource_url": "https://api.discogs.com/users/fictional-seller"
+   },
+   "release": {
+    "id": 3009,
+    "description": "Theo Achterberg Ensemble - Canal Light (LP, Album)",
+    "artist": "Theo Achterberg Ensemble",
+    "title": "Canal Light",
+    "format": "LP, Album",
+    "year": 2023,
+    "catalog_number": "FX-3009",
+    "thumbnail": "",
+    "resource_url": "https://api.discogs.com/releases/3009"
+   },
+   "audio": false,
+   "in_cart": false,
+   "weight": 230,
+   "format_quantity": 1,
+   "external_id": "",
+   "location": ""
+  }
+ ]
+}
